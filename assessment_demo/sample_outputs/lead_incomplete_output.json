@@ -1,0 +1,37 @@
+{
+  "lead": {
+    "lead_id": "lead_1043",
+    "name": "Asha Verma",
+    "email": "asha@example.com",
+    "company": "CoachLaunch",
+    "role": "",
+    "company_size": "1-10",
+    "budget": "",
+    "purchase_timeline": "",
+    "goal": "Need help setting up something for leads",
+    "pain_points": "Current system is messy",
+    "source_campaign": "Organic",
+    "country": "India",
+    "business_type": "Coaching"
+  },
+  "classification": {
+    "label": "cold",
+    "score": 0,
+    "reasoning": [
+      "Some key qualification fields are missing"
+    ],
+    "missing_fields": [
+      "budget",
+      "purchase_timeline",
+      "role"
+    ],
+    "confidence": 0.59
+  },
+  "response": {
+    "channel": "email",
+    "subject": "Asha, a quick follow-up so we can guide CoachLaunch",
+    "message": "Hi Asha, thanks for reaching out. I can already see you're looking to Need help setting up something for leads. To recommend the best setup for CoachLaunch, could you share a bit more about budget, purchase_timeline? That will help us suggest the right funnel and follow-up automation without overcomplicating things.",
+    "tone": "helpful, human, clarifying"
+  },
+  "requires_human_review": false
+}

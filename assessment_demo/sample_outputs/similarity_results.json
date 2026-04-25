@@ -1,0 +1,23 @@
+{
+  "query": "luxury fitness landing page",
+  "results": [
+    {
+      "asset_id": "img_223",
+      "type": "image",
+      "score": 0.024,
+      "match_reason": "semantic and metadata similarity"
+    },
+    {
+      "asset_id": "tpl_98",
+      "type": "template",
+      "score": 0.006,
+      "match_reason": "semantic and metadata similarity"
+    },
+    {
+      "asset_id": "tpl_17",
+      "type": "template",
+      "score": -0.257,
+      "match_reason": "semantic and metadata similarity"
+    }
+  ]
+}

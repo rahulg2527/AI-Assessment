@@ -1,0 +1,13 @@
+{
+  "workspace_id": "ws_14",
+  "provider": "stability_ai",
+  "base_model": "sdxl",
+  "task": "image_generation",
+  "prompt": "Create a clean hero image of our founder speaking on stage, featuring founder_face_v2",
+  "dimensions": "1024x1024",
+  "lora": {
+    "enabled": true,
+    "lora_id": "founder_face_v2",
+    "strength": 0.75
+  }
+}

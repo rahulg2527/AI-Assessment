@@ -1,0 +1,15 @@
+{
+  "queued_jobs": 4,
+  "by_priority": {
+    "high_priority": 2,
+    "normal_priority": 1,
+    "low_priority": 1
+  },
+  "by_type": {
+    "image": 2,
+    "video": 1,
+    "voice": 1
+  },
+  "estimated_total_cost": 1.15,
+  "next_job_to_process": "job_1001"
+}

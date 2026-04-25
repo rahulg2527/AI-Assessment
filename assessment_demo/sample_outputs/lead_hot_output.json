@@ -1,0 +1,37 @@
+{
+  "lead": {
+    "lead_id": "lead_1042",
+    "name": "Rahul Mehta",
+    "email": "rahul@example.com",
+    "company": "FitGrowth Studio",
+    "role": "Founder",
+    "company_size": "11-50",
+    "budget": "2500 USD/month",
+    "purchase_timeline": "within 2 weeks",
+    "goal": "Need a funnel and follow-up automation to get more trial bookings",
+    "pain_points": "We lose leads because nobody follows up fast enough",
+    "source_campaign": "Meta Ads - April",
+    "country": "India",
+    "business_type": "Gym"
+  },
+  "classification": {
+    "label": "hot",
+    "score": 100,
+    "reasoning": [
+      "Budget indicates buying readiness",
+      "High urgency with near-term timeline",
+      "Decision-maker role identified",
+      "Company size fits target segment",
+      "Free-text answers show strong purchase intent"
+    ],
+    "missing_fields": [],
+    "confidence": 0.95
+  },
+  "response": {
+    "channel": "email",
+    "subject": "Rahul, we can help you move fast on Need a funnel and follow-up automation to get more trial bookings",
+    "message": "Hi Rahul, thanks for the details. Based on what you shared, FitGrowth Studio already has a clear use case and a strong need for faster follow-up. Since you're looking at within 2 weeks, I'd suggest we start with a lean funnel plus automated lead response so opportunities are not missed. If you'd like, I can map the fastest setup for you.",
+    "tone": "warm, confident, action-oriented"
+  },
+  "requires_human_review": false
+}

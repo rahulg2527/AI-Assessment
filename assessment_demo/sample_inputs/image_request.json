@@ -1,0 +1,10 @@
+{
+  "workspace_id": "ws_14",
+  "asset_type": "image",
+  "prompt": "Create a clean hero image of our founder speaking on stage",
+  "priority": "high_priority",
+  "dimensions": "1024x1024",
+  "brand_kit_id": "brand_44",
+  "lora_id": "founder_face_v2",
+  "lora_strength": 0.75
+}

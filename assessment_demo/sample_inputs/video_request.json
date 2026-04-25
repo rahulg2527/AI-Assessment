@@ -1,0 +1,8 @@
+{
+  "workspace_id": "ws_14",
+  "asset_type": "video",
+  "prompt": "Create a 10-second promo for a gym membership launch",
+  "priority": "normal_priority",
+  "duration_seconds": 10,
+  "brand_kit_id": "brand_44"
+}

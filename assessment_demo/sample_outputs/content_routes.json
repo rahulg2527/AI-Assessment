@@ -1,0 +1,23 @@
+{
+  "image_route": {
+    "asset_type": "image",
+    "selected_provider": "replicate",
+    "primary_provider": "stability_ai",
+    "backup_provider": "replicate",
+    "reason": "fallback selected due to primary degradation"
+  },
+  "video_route": {
+    "asset_type": "video",
+    "selected_provider": "runway",
+    "primary_provider": "runway",
+    "backup_provider": "pika",
+    "reason": "primary provider healthy"
+  },
+  "voice_route": {
+    "asset_type": "voice",
+    "selected_provider": "elevenlabs",
+    "primary_provider": "elevenlabs",
+    "backup_provider": "azure_tts",
+    "reason": "primary provider healthy"
+  }
+}
